@@ -59,3 +59,6 @@ Monday, December 2nd
 ---
 - PCF check
 
+Tuesday, December 3rd
+---
+- ReadME completed
